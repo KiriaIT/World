@@ -1,0 +1,1 @@
+// This file is intentionally empty. Config lives at project root .eslintrc.cjs
